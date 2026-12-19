@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#fff6f5" />
+    <meta
+      name="description"
+      content="Một tấm thiệp Giáng Sinh nhỏ gửi chị Cat."
+    />
+    <title>Noel gửi chị Cat ✨</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="snow" id="snow" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Về đầu trang">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 36" focusable="false">
+            <path d="m16 1 2 5 5 .4-3.9 3.2 1.4 4.8-4.5-2.8-4.5 2.8 1.4-4.8L9 6.4l5-.4 2-5Z" fill="#d5a849" />
+            <path d="m16 8-6 9h3L7 24h4l-7 8h24l-7-8h4l-6-7h3l-6-9Z" fill="#28664b" />
+            <path d="M14 30h4v5h-4z" fill="#9d5543" />
+            <circle cx="13" cy="19" r="1.4" fill="#c83e49" />
+            <circle cx="20" cy="24" r="1.5" fill="#c83e49" />
+            <circle cx="12" cy="27" r="1.3" fill="#f0c86e" />
+          </svg>
+        </span>
+        <span>một chút yêu thương</span>
+      </a>
+      <nav class="main-nav" aria-label="Điều hướng chính">
+        <a href="#letter">Lá thư</a>
+        <a href="#memories">Kỷ niệm</a>
+        <a class="nav-gift" href="#letter" aria-label="Dành riêng cho chị Cat">♡ <span>Dành riêng cho chị Cat</span></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section-wrap" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-star">✦</span> NOEL 2026 · GỬI NGƯỜI THƯƠNG</p>
+          <h1>Mùa đông này,<br />mình có <em>nhau.</em></h1>
+          <p class="hero-description">
+            Ngoài kia trời có lạnh đến đâu, chỉ cần nghĩ đến chị Cat là trong lòng
+            mình đã thấy ấm áp rồi.
+          </p>
+          <div class="hero-actions">
+            <button class="button button-primary" id="hero-open" type="button">
+              <span aria-hidden="true">✉</span> Mở món quà nhỏ
+            </button>
+            <a class="button button-quiet" href="#memories">Xem kỷ niệm <span aria-hidden="true">↓</span></a>
+          </div>
+          <p class="little-note"><span aria-hidden="true">♡</span> làm riêng cho chị Cat</p>
+        </div>
+
+        <div class="hero-art" aria-label="Ảnh kỷ niệm của hai chúng mình">
+          <span class="orbit orbit-one" aria-hidden="true"></span>
+          <span class="orbit orbit-two" aria-hidden="true"></span>
+          <span class="sparkle sparkle-one" aria-hidden="true">✦</span>
+          <span class="sparkle sparkle-two" aria-hidden="true">✧</span>
+          <div class="photo-main">
+            <img src="assets/anh-chung.png" alt="Hai chúng mình tạo dáng thật vui" />
+            <span class="photo-sticker">our little<br />world <span>♡</span></span>
+          </div>
+          <figure class="photo-polaroid">
+            <img src="assets/anh-em.png" alt="Khoảnh khắc đáng yêu của chị Cat" />
+            <figcaption>người làm tim mình vui ✿</figcaption>
+          </figure>
+          <span class="art-caption"><span class="caption-dot"></span> một mùa Noel có chị Cat</span>
+        </div>
+      </section>
+
+      <section class="letter-section" id="letter">
+        <div class="section-wrap letter-layout">
+          <div class="letter-intro">
+            <p class="eyebrow"><span class="eyebrow-star">✦</span> MỘT LỜI NHẮN NHỎ</p>
+            <h2>Có vài điều<br />mình muốn <em>nói với chị Cat.</em></h2>
+            <p class="section-description">
+              Gói ghém một chút thương, một chút nhớ, và thật nhiều điều dịu dàng
+              trong chiếc thiệp này.
+            </p>
+            <div class="handwritten-note">Gửi chị Cat, người mình thương nhất <span>♡</span></div>
+          </div>
+
+          <div class="letter-card-wrap">
+            <div class="letter-card" id="letter-card">
+              <div class="letter-topline"><span>DECEMBER 2026</span><span aria-hidden="true">✦ ✦ ✦</span></div>
+              <div class="envelope-art" aria-hidden="true">
+                <span class="envelope-heart">♥</span>
+                <span class="envelope-flap"></span>
+              </div>
+              <p class="envelope-hint" id="envelope-hint">Có một lá thư dành riêng cho chị Cat</p>
+              <button class="button button-primary letter-button" id="letter-toggle" type="button" aria-expanded="false" aria-controls="letter-copy">
+                Mở thư nhé <span aria-hidden="true">♡</span>
+              </button>
+              <article class="letter-copy" id="letter-copy" hidden>
+                <p>Chị Cat à,</p>
+                <p>
+                  Noel lại về rồi. Cảm ơn chị vì đã làm những ngày bình thường của
+                  mình trở nên thật đặc biệt. Có chị bên cạnh, những điều bé xíu
+                  cũng hóa thành kỷ niệm mà mình muốn cất giữ thật lâu.
+                </p>
+                <p>
+                  Mong rằng mình sẽ còn cùng nhau đi qua thật nhiều mùa đông nữa —
+                  chậm rãi, vui vẻ, và luôn có nhau. Chúc chị một mùa Giáng Sinh
+                  thật ấm áp. Thương chị thật nhiều.
+                </p>
+                <p class="letter-signoff">Người luôn muốn ở cạnh chị <span>♡</span></p>
+              </article>
+              <span class="card-flower flower-left" aria-hidden="true">✿</span>
+              <span class="card-flower flower-right" aria-hidden="true">✿</span>
+            </div>
+              <span class="letter-shadow-note" aria-hidden="true">for chị Cat, always</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="memories-section section-wrap" id="memories">
+        <div class="memories-heading">
+          <p class="eyebrow"><span class="eyebrow-star">✦</span> CHÚNG MÌNH</p>
+          <h2>Những điều bé xíu<br />mà <em>mình thương.</em></h2>
+        </div>
+        <div class="memory-grid">
+          <article class="memory-card memory-pink">
+            <span class="memory-number">01</span>
+            <span class="memory-icon" aria-hidden="true">☻</span>
+            <h3>Những lần cùng cười</h3>
+            <p>Vì ở cạnh chị, ngay cả những chuyện ngốc nghếch cũng thành vui.</p>
+          </article>
+          <article class="memory-card memory-cream">
+            <span class="memory-number">02</span>
+            <span class="memory-icon" aria-hidden="true">☁</span>
+            <h3>Cảm giác bình yên</h3>
+            <p>Chẳng cần điều gì thật lớn lao, chỉ cần mình ở cạnh nhau thôi.</p>
+          </article>
+          <article class="memory-card memory-green">
+            <span class="memory-number">03</span>
+            <span class="memory-icon" aria-hidden="true">♡</span>
+            <h3>Còn nhiều mùa Noel</h3>
+            <p>Mong những mùa đông sau, chiếc thiệp này vẫn được gửi đến chị.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="closing-section">
+        <div class="holiday-scene" aria-hidden="true">
+          <div class="animated-tree">
+            <svg class="tree-art" viewBox="0 0 120 160" role="presentation">
+              <path d="M60 20 43 46h10L33 69h13L24 96h24l-9 12h42l-9-12h24L74 69h13L67 46h10L60 20Z" fill="#b6d5bd" />
+              <path d="M60 20 43 46h10L33 69h13L24 96h24l-9 12h42l-9-12h24L74 69h13L67 46h10L60 20Z" fill="none" stroke="#e3f0e4" stroke-linejoin="round" stroke-width="2" />
+              <path d="M55 108h10v18H55z" fill="#bd8d76" />
+              <path class="tree-garland" d="M47 48c24 7 3 12 26 18M38 72c28 7 4 13 43 19M31 96c19 4 24 4 58 0" fill="none" stroke="#f3d9a4" stroke-linecap="round" stroke-width="2" />
+              <circle class="tree-light light-one" cx="53" cy="56" r="3" fill="#f8c5a5" />
+              <circle class="tree-light light-two" cx="68" cy="69" r="3" fill="#ffe8a7" />
+              <circle class="tree-light light-three" cx="43" cy="82" r="3" fill="#f4aeb9" />
+              <circle class="tree-light light-four" cx="77" cy="91" r="3" fill="#fff0bc" />
+              <circle class="tree-light light-five" cx="57" cy="99" r="3" fill="#f8c5a5" />
+              <path class="tree-star" d="m60 7 3.4 7 7.7 1.1-5.6 5.4 1.3 7.6-6.8-3.6-6.8 3.6 1.3-7.6-5.6-5.4 7.7-1.1L60 7Z" fill="#f5d48e" />
+              <ellipse cx="60" cy="128" rx="31" ry="5" fill="#fff8f4" opacity=".75" />
+            </svg>
+          </div>
+          <div class="santa-flight">
+            <img class="santa-reindeer-art" src="assets/santa-reindeer-cutout.png" alt="" />
+          </div>
+        </div>
+        <div class="closing-sparkle" aria-hidden="true">✧</div>
+        <p class="eyebrow">MERRY CHRISTMAS, CHỊ CAT</p>
+        <h2>Chúc chị Cat một mùa<br />Giáng Sinh <em>thật ấm.</em></h2>
+        <p class="closing-copy">Còn cái ôm này, mình xin gửi chị ngay bây giờ nhé?</p>
+        <button class="button button-light" id="hug-button" type="button"><span aria-hidden="true">♡</span> Gửi chị một cái ôm</button>
+        <p class="hug-message" id="hug-message" role="status" aria-live="polite"></p>
+        <p class="closing-signature">thương chị, hôm nay và cả những ngày sau <span>♡</span></p>
+      </section>
+    </main>
+
+    <footer class="site-footer"><span>made with <span aria-label="love">♡</span> and a little christmas magic</span><a href="#home">lên đầu trang ↑</a></footer>
+    <button class="music-toggle" id="music-toggle" type="button" aria-label="Bật nhạc nền" aria-pressed="false">
+      <span class="music-symbol" aria-hidden="true">♫</span>
+      <span id="music-label">Bật nhạc</span>
+    </button>
+    <audio id="background-music" loop preload="none">
+      <source src="Download.mp3" type="audio/mpeg" />
+    </audio>
+  </body>
+</html>
