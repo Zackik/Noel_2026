@@ -14,3 +14,13 @@ Mở `index.html` bằng trình duyệt. Khi muốn gửi cho người ấy bằ
 - `script.js` điều khiển tuyết rơi, mở thư và hiệu ứng gửi cái ôm.
 
 Các ảnh ban đầu bạn gửi được giữ nguyên ở thư mục gốc; trang dùng bản sao trong `assets/`.
+
+
+https://github.com/user-attachments/assets/04384c79-1392-4d46-9e8d-fcdddaa191b1
+
+
+
+
+
+
+
